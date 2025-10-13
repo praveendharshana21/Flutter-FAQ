@@ -1,0 +1,5 @@
+# Igonre all text files
+*.txt
+
+#Igonre all Json files
+*.Json
